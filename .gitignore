@@ -1,0 +1,31 @@
+# Saída de build
+bin/
+obj/
+publish/
+
+# Visual Studio / VS Code / Rider
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs e temporários
+*.log
+*.tmp
+*.cache
+TestResults/
+
+# Pacotes NuGet
+*.nupkg
+packages/
+
+# Relatórios exportados nos testes
+*.csv
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
+Desktop.ini
