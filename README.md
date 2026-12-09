@@ -57,4 +57,3 @@ Se a tela inicial mostrar a conexão em vermelho, confira se o MySQL está rodan
 ## Autores
 
 - Carlos Henrique Lima
-- *(nome do colega, se o trabalho for em dupla)*
